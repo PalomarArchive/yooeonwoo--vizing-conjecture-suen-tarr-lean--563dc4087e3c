@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "VizingConjecture.vizing_conjecture.variants.suen_tarr",
+    "VizingConjecture.vizing_conjecture.variants.clark_suen"
+  ]
+}
